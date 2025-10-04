@@ -1,0 +1,117 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/"></ion-back-button>
+    </ion-buttons>
+    <ion-buttons slot="end">
+      <ion-button>
+        <img src="assets/imagens/logo2.png" alt="Minha Imagem" class="icon-img">
+      </ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <br>
+
+  <div class="form-card">
+    <h2 class="title">Comparar Cenários</h2>
+    <br>
+
+       <ion-segment value="cenarioA" mode="md" class="cenario-buttons">
+  <ion-segment-button value="cenarioA" class="cenario-btn">
+    <ion-label>Cenário A</ion-label>
+  </ion-segment-button>
+  <ion-segment-button value="cenarioB" class="cenario-btn">
+    <ion-label>Cenário B</ion-label>
+  </ion-segment-button>
+</ion-segment>
+
+    <div class="campo">
+      <label class="campo-label">Valor inicial</label>
+      <ion-input type="number" placeholder="R$ 0,00"></ion-input>
+    </div>
+
+    <div class="campo">
+      <label class="campo-label">Aporte mensal</label>
+      <ion-input type="number" placeholder="R$ 0,00"></ion-input>
+    </div>
+
+    <div class="campo">
+      <label class="campo-label">Taxa de juros</label>
+      <ion-input type="number" placeholder="%"></ion-input>
+    </div>
+  <br>
+  </div>
+
+  <div class="form-card">
+    <h2 class="title">Comparar Cenários</h2>
+    <br>
+
+     <ion-segment value="cenarioA" mode="md" class="cenario-buttons">
+  <ion-segment-button value="cenarioA" class="cenario-btn">
+    <ion-label>Cenário A</ion-label>
+  </ion-segment-button>
+  <ion-segment-button value="cenarioB" class="cenario-btn">
+    <ion-label>Cenário B</ion-label>
+  </ion-segment-button>
+</ion-segment>
+
+
+    <div class="campo">
+      <label class="campo-label">Valor inicial</label>
+      <ion-input type="number" placeholder="R$ 0,00"></ion-input>
+    </div>
+
+    <div class="campo">
+      <label class="campo-label">Aporte mensal</label>
+      <ion-input type="number" placeholder="R$ 0,00"></ion-input>
+    </div>
+
+    <div class="campo">
+      <label class="campo-label">Taxa de juros</label>
+      <ion-input type="number" placeholder="%"></ion-input>
+    </div>
+    <br>
+
+  </div>
+  <br>
+
+      <ion-button expand="block" class="calc-btn">Comparar</ion-button>
+
+      <div class="resultado">
+    
+    
+    <br>
+  </div>
+
+
+</ion-content>
+
+<ion-footer>
+  <ion-toolbar>
+    <ion-tabs>
+      <ion-tab-bar slot="bottom">
+        <ion-tab-button tab="home" routerLink="/home">
+          <ion-icon name="home-outline"></ion-icon>
+          <ion-label>Home</ion-label>
+        </ion-tab-button>
+
+        <ion-tab-button tab="nova" routerLink="/simulacao">
+          <ion-icon name="calculator-outline"></ion-icon>
+          <ion-label>Nova Simulação</ion-label>
+        </ion-tab-button>
+
+        <ion-tab-button tab="comparar">
+          <ion-icon name="bar-chart-outline" routerLink="/cenarios"></ion-icon>
+          <ion-label>Comparar</ion-label>
+        </ion-tab-button>
+
+        <ion-tab-button tab="sobre">
+          <ion-icon name="information-circle-outline" routerLink="/simulacao2"></ion-icon>
+          <ion-label>Salvos</ion-label>
+        </ion-tab-button>
+      </ion-tab-bar>
+    </ion-tabs>
+  </ion-toolbar>
+</ion-footer>

@@ -1,0 +1,108 @@
+ion-content {
+  --background: #F3F6F9;
+}
+
+.form-card {
+  background: #fff;
+  padding: 16px;
+  border-radius: 12px;
+  margin: 20px;
+      border: 2px solid #DADDE0;
+
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 16px;
+  font-weight: bold;
+  font-size: 24px;
+}
+
+.segmento {
+  margin-bottom: 16px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+ion-segment-button {
+  --color: #666;
+  --color-checked: #fff;
+  --background: #f1f1f1;
+  --background-checked: #3288ED;
+  --indicator-box-shadow: none;
+}
+
+.calc-btn {
+  margin: 10px auto; 
+  display: block; 
+  width: 240px; 
+  height: 40px; 
+  --background: #3288ED;
+  border-radius: 10px;
+  font-size: 15px; 
+}
+
+.icon-img {
+  width: 100%;
+  max-width: 28px;
+  height: auto;
+  display: block;
+}
+
+.campo {
+  margin-bottom: 16px;
+}
+
+.campo-label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #333;
+  font-weight: 500;
+}
+
+ion-input {
+  --background: #fff;
+  --border-radius: 10px;
+  --border-color: #dcdcdc;
+  --border-width: 1px;
+  --padding-start: 10px;
+  border: 1px solid #dcdcdc;
+  border-radius: 10px;
+  font-size: 14px;
+  height: 40px;
+}
+
+ion-tab-bar {
+  --background: #fff;
+  border-top: 1px solid #ddd;
+}
+
+.cenario-buttons {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.cenario-btn {
+  flex: 1;
+  --border-radius: 10px; 
+  font-weight: 500;
+}
+
+.cenario-btn.ativo {
+  --background: #3288ED;
+  --color: #fff;
+  --border-color: transparent;
+}
+
+.resultado {
+  background: #AEC6DB;
+  margin-top: 24px;
+  padding: 20px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+
+    

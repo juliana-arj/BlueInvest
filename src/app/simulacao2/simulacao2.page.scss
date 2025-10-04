@@ -1,0 +1,67 @@
+.simulacao-card {
+  border-radius: 12px;
+  margin: 10px 0;
+  padding: 6px 0;
+  border: 1px solid #DADDE0;
+}
+
+
+.titulo-simulacao {
+  font-weight: bold;
+  font-size: 1.5rem; 
+}
+
+.btn-group {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.btn-fechar {
+  --background: #979494;   
+  --color: #fff;
+  font-weight: bold;
+  border-radius: 8px;
+}
+
+.btn-sobre {
+  --background: #3288ED;   
+  --color: #fff;
+  font-weight: bold;
+  border-radius: 8px;
+}
+
+.detalhes {
+  text-align: center;
+  margin-top: 12px;
+}
+
+.detalhes h2 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #2D2D32;
+}
+
+
+.valor {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.grafico-placeholder {
+  width: 160px;   
+  height: 160px;  
+  margin: 0 auto;
+  background: #e0e0e0;
+  border-radius: 2px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.icon-img {
+  width: 100%;
+  max-width: 28px;
+  height: auto;
+  display: block;
+}

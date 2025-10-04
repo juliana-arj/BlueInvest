@@ -1,0 +1,30 @@
+.logo-container {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.logo {
+  width: 250px;
+  max-width: 70%;
+}
+
+.titulo {
+  font-weight: bold;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.texto {
+  font-size: 16px;
+  line-height: 1.6;
+  text-align: justify;
+  color: #333;
+  
+}
+
+.link {
+  color: #3288ED;
+  text-decoration: none;
+  font-weight: 500;
+}

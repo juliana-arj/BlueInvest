@@ -1,0 +1,88 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/"></ion-back-button>
+    </ion-buttons>
+    <ion-buttons slot="end">
+      <ion-button>
+        <img src="assets\imagens\logo2.png" alt="Minha Imagem" class="icon-img">
+      </ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+
+<ion-content class="ion-padding">
+
+<div class="form-card">
+  <br>
+  
+  <h2 class="title">Nova Simulação</h2>
+  <br>
+
+  <div class="campo">
+    <label class="campo-label">Valor inicial</label>
+    <ion-input type="number" placeholder="R$ 0,00"></ion-input>
+  </div>
+
+  <div class="campo">
+    <label class="campo-label">Aporte mensal</label>
+    <ion-input type="number" placeholder="R$ 0,00"></ion-input>
+  </div>
+
+  <div class="campo">
+    <label class="campo-label">Taxa de juros</label>
+    <ion-input type="number" placeholder="%"></ion-input>
+  </div>
+
+  <div class="campo">
+    <label class="campo-label">Tempo</label>
+    <div class="linha">
+      <ion-input type="number" placeholder="0"></ion-input>
+      <ion-select interface="popover" placeholder="meses">
+        <ion-select-option value="meses">meses</ion-select-option>
+        <ion-select-option value="anos">anos</ion-select-option>
+      </ion-select>
+    </div>
+  </div>
+  <br>
+
+  <ion-button expand="block" class="calc-btn">Calcular</ion-button>
+</div>
+
+  <div class="resultado">
+    <p class="texto">Seu lucro final será de:</p>
+    <h2 class="valor">R$ 0,00</h2>
+    <div class="grafico">Gráfico</div>
+    <br>
+  </div>
+
+</ion-content>
+
+<ion-footer>
+  <ion-toolbar>
+    <ion-tabs>
+      <ion-tab-bar slot="bottom">
+        <ion-tab-button tab="home" routerLink="/home">
+          <ion-icon name="home-outline"></ion-icon>
+          <ion-label>Home</ion-label>
+        </ion-tab-button>
+
+        <ion-tab-button tab="nova" routerLink="/simulacao">
+          <ion-icon name="calculator-outline"></ion-icon>
+          <ion-label>Nova Simulação</ion-label>
+        </ion-tab-button>
+
+        <ion-tab-button tab="comparar" routerLink="/cenarios">
+          <ion-icon name="bar-chart-outline"></ion-icon>
+          <ion-label>Comparar</ion-label>
+        </ion-tab-button>
+
+        <ion-tab-button tab="sobre" routerLink="/simulacao2">
+          <ion-icon name="information-circle-outline"></ion-icon>
+          <ion-label>Salvos</ion-label>
+        </ion-tab-button>
+      </ion-tab-bar>
+    </ion-tabs>
+  </ion-toolbar>
+</ion-footer>

@@ -1,0 +1,7 @@
+{
+  "name": "BlueInvest",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

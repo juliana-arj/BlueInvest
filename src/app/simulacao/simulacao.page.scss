@@ -1,0 +1,103 @@
+ion-content {
+  --background: #F3F6F9;
+}
+
+.form-card {
+  background: #fff;
+  padding: 16px;
+  border-radius: 12px;
+    border: 2px solid #DADDE0;
+
+  margin: 20px;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 16px;
+  font-weight: bold;
+  font-size: 24px;
+  
+}
+
+.calc-btn {
+  margin-top: 10px;
+  --background: #3288ED;
+  border-radius: 10px;
+}
+
+.resultado {
+  background: #AEC6DB;
+  margin-top: 24px;
+  padding: 20px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.resultado .texto {
+  margin: 0;
+  font-size: 20px;
+  color: #2D2D32;
+font-weight: bold;
+
+  
+}
+
+.resultado .valor {
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff;
+  margin: 10px 0;
+}
+
+.grafico {
+  background: #d3d3d3;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+.icon-img {
+  width: 100%;
+  max-width: 28px; 
+  height: auto;    
+  display: block;
+}
+
+.campo {
+  margin-bottom: 16px;
+}
+
+.campo-label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #333;
+  font-weight: 500;
+}
+
+ion-input, ion-select {
+  --background: #fff;
+  --border-radius: 10px;
+  --border-color: #DADDE0;
+  --border-width: 1px;
+  --padding-start: 10px;
+  border: 1px solid #DADDE0;
+  border-radius: 10px;
+  font-size: 14px;
+  height: 40px;
+}
+
+.linha {
+  display: flex;
+  gap: 8px;
+}
+
+.linha ion-input {
+  flex: 1;
+}
+
+.linha ion-select {
+  width: 100px;
+}
